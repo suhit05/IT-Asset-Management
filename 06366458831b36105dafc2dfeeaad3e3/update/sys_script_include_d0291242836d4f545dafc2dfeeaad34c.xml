@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1160184_it_ass_0.AssetUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description>Utility script include</description>
+        <mobile_callable>false</mobile_callable>
+        <name>AssetUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var AssetUtils = Class.create();
+AssetUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    checkAvailability: function() {
+        var stock = 0;
+        var assetType = this.getParameter('sysparm_asset_type');
+        var gr = new GlideRecord('x_1160184_it_ass_0_asset_catalog');
+        gr.addQuery('asset_type', assetType);
+        gr.addQuery('available_stock', '>', 0);
+        gr.query();
+
+        while (gr.next()) {
+            stock += gr.available_stock;
+        }
+        return stock + '';
+
+    },
+
+    getFulfillmentDate: function(param1) {
+        var assetType = this.getParameter('sysparm_asset_type');
+        var days = 3;
+
+        if (assetType == 'laptop') {
+            days = 7;
+        } else if (assetType == 'software_license') {
+            days = 1;
+        }
+
+        var gdt = new GlideDateTime(); //declaring GlideDateTime object. This will have current date and time of instance
+        gdt.addDaysUTC(days); //adding days to the gdt object
+
+        return (gdt.getDate().getByFormat('dd-MM-yyyy')); //retuning days it will take to fulfill in 'dd-mm-yyyy'  format
+    },
+    type: 'AssetUtils'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 19:04:26</sys_created_on>
+        <sys_id>d0291242836d4f545dafc2dfeeaad34c</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name>AssetUtils</sys_name>
+        <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+        <sys_update_name>sys_script_include_d0291242836d4f545dafc2dfeeaad34c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 16:30:59</sys_updated_on>
+    </sys_script_include>
+</record_update>
