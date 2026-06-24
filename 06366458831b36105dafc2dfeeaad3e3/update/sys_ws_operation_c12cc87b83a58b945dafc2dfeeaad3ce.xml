@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>GET</http_method>
+        <name>getStatus</name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+var respondeBody = {};
+var number = request.pathParams.number;
+
+
+
+var gr = new GlideRecord('x_1160184_it_ass_0_asset_request');
+gr.addQuery('number',number);
+gr.query();
+
+
+
+if(gr.next())
+{
+	respondeBody.number=gr.number;
+	respondeBody.status=gr.status;
+	respondeBody.asset_type=gr.asset_type;
+	respondeBody.requested_by=gr.getDisplayValue('requested_by');
+	respondeBody.created_on = gr.sys_created_on;
+
+	response.setStatus(200);
+	response.setBody(respondeBody);
+}
+
+
+else{
+	response.setStatus(404);
+	respondeBody.error = "No Asset found! Please check again";
+	response.setBody(respondeBody);
+}
+
+
+
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_1160184_it_ass_0/7894561230/getStatus/{number}</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/getStatus/{number}</relative_path>
+        <request_example/>
+        <requires_acl_authorization>false</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:29:22</sys_created_on>
+        <sys_id>c12cc87b83a58b945dafc2dfeeaad3ce</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>getStatus</sys_name>
+        <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+        <sys_update_name>sys_ws_operation_c12cc87b83a58b945dafc2dfeeaad3ce</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:42:22</sys_updated_on>
+        <web_service_definition display_value="AssetRequest Details">41cbc43f83a58b945dafc2dfeeaad345</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>
