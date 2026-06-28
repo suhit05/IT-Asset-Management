@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1160184_it_ass_0.IP_Utils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>This script include calls the IP Geolocation Api and fetches ip address details for a specific ip address.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>IP_Utils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var IP_Utils = Class.create();
+IP_Utils.prototype = {
+    initialize: function() {},
+
+    fetchDetails: function(ipAddress) {
+        try {
+            var r = new sn_ws.RESTMessageV2('x_1160184_it_ass_0.Fetch IP Details', 'GET IP Details');
+            r.setQueryParameter('ip', ipAddress);
+            var response = r.execute();
+            var responseBody = response.getBody();
+            var httpStatus = response.getStatusCode();
+
+            if (httpStatus == 200) {
+
+                var responseObject = JSON.parse(responseBody);
+                current.u_city = responseObject.city;
+                current.u_timezone = responseObject.time_zone.name;
+                current.u_country = responseObject.country_name;
+                current.setWorkflow(false);
+                current.update();
+            } else {
+                gs.error("Failed to fetch IP details. Status: " + httpStatus);
+            }
+
+
+        } catch (ex) {
+            var message = ex.message;
+        }
+    },
+
+    type: 'IP_Utils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-28 12:47:19</sys_created_on>
+        <sys_id>a7171fb8833dc3d45dafc2dfeeaad383</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>IP_Utils</sys_name>
+        <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+        <sys_update_name>sys_script_include_a7171fb8833dc3d45dafc2dfeeaad383</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-28 12:51:05</sys_updated_on>
+    </sys_script_include>
+</record_update>

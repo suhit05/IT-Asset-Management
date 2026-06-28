@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>POST</http_method>
+        <name>requestAsset</name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+ //create endpoint accepts asset_type, requested_by_email, justification and creates an Asset Request record
+//returns JSON with success status, request number, and sys_id
+var responseBody={};
+var requestBody = request.body.data;
+var gr = new GlideRecord('x_1160184_it_ass_0_asset_request');
+gr.initialize();
+gr.asset_type=requestBody.asset_type;
+gr.requested_by=requestBody.requested_by;
+gr.justification=requestBody.justification;
+gr.insert();
+
+responseBody.number = gr.number;
+responseBody.sys_id=gr.sys_id;
+
+response.setStatus(200);
+response.setBody(responseBody);
+
+
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_1160184_it_ass_0/7894561230/requestAsset</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/requestAsset</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:45:40</sys_created_on>
+        <sys_id>2292d43b83298b945dafc2dfeeaad314</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>requestAsset</sys_name>
+        <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+        <sys_update_name>sys_ws_operation_2292d43b83298b945dafc2dfeeaad314</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 20:00:01</sys_updated_on>
+        <web_service_definition display_value="AssetRequest Details">41cbc43f83a58b945dafc2dfeeaad345</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

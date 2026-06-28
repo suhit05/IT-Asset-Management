@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_enter_ip_address" label="Enter IP Adress" language="en" table="x_1160184_it_ass_0_asset">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_enter_ip_address</element>
+            <help/>
+            <hint/>
+            <label>Enter IP Adress</label>
+            <language>en</language>
+            <name>x_1160184_it_ass_0_asset</name>
+            <plural>Enter IP Adress</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-28 11:49:05</sys_created_on>
+            <sys_id>220ccf3483f9c3d45dafc2dfeeaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Enter IP Adress</sys_name>
+            <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+            <sys_update_name>sys_documentation_x_1160184_it_ass_0_asset_u_enter_ip_address_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-28 11:49:05</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
