@@ -2,7 +2,7 @@
     <sys_rest_message_fn_param_defs action="INSERT_OR_UPDATE">
         <name>apiKey</name>
         <order>100</order>
-        <rest_message_function display_value="Default GET">ecad433883f9c3d45dafc2dfeeaad314</rest_message_function>
+        <rest_message_function display_value="GET IP Details">ecad433883f9c3d45dafc2dfeeaad314</rest_message_function>
         <sys_class_name>sys_rest_message_fn_param_defs</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-28 11:57:20</sys_created_on>

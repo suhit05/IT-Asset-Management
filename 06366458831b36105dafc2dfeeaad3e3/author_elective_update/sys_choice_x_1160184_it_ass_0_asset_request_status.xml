@@ -1,120 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_choice action="INSERT_OR_UPDATE" field="asset_type" table="x_1160184_it_ass_0_asset_catalog" version="3">
+    <sys_choice action="INSERT_OR_UPDATE" field="status" table="x_1160184_it_ass_0_asset_request" version="3">
         <sys_choice_set action="INSERT_OR_UPDATE">
-            <element>asset_type</element>
-            <name>x_1160184_it_ass_0_asset_catalog</name>
+            <element>status</element>
+            <name>x_1160184_it_ass_0_asset_request</name>
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-22 04:00:45</sys_created_on>
-            <sys_id>7988e09c831b36105dafc2dfeeaad3a6</sys_id>
+            <sys_created_on>2026-02-22 04:16:33</sys_created_on>
             <sys_mod_count>0</sys_mod_count>
-            <sys_name>asset_type</sys_name>
+            <sys_name>status</sys_name>
             <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
             <sys_policy/>
             <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
-            <sys_update_name>sys_choice_x_1160184_it_ass_0_asset_catalog_asset_type</sys_update_name>
+            <sys_update_name>sys_choice_x_1160184_it_ass_0_asset_request_status</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-22 04:00:45</sys_updated_on>
+            <sys_updated_on>2026-02-22 04:16:33</sys_updated_on>
         </sys_choice_set>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>asset_type</element>
+            <element>status</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Laptop</label>
+            <label>Draft</label>
             <language>en</language>
-            <name>x_1160184_it_ass_0_asset_catalog</name>
+            <name>x_1160184_it_ass_0_asset_request</name>
             <sequence>0</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-22 04:00:45</sys_created_on>
+            <sys_created_on>2026-02-22 04:16:33</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>7188e09c831b36105dafc2dfeeaad3a6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-22 04:00:45</sys_updated_on>
-            <value>laptop</value>
+            <sys_updated_on>2026-02-22 04:16:33</sys_updated_on>
+            <value>draft</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>asset_type</element>
+            <element>status</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Monitor</label>
+            <label>Pending Approval</label>
             <language>en</language>
-            <name>x_1160184_it_ass_0_asset_catalog</name>
+            <name>x_1160184_it_ass_0_asset_request</name>
             <sequence>1</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-22 04:00:45</sys_created_on>
+            <sys_created_on>2026-02-22 04:16:33</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>3988e09c831b36105dafc2dfeeaad3b5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-22 04:00:45</sys_updated_on>
-            <value>monitor</value>
+            <sys_updated_on>2026-02-22 04:16:33</sys_updated_on>
+            <value>pending_approval</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>asset_type</element>
+            <element>status</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Mouse/Keyboard</label>
+            <label>Approved</label>
             <language>en</language>
-            <name>x_1160184_it_ass_0_asset_catalog</name>
+            <name>x_1160184_it_ass_0_asset_request</name>
             <sequence>2</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-22 04:00:45</sys_created_on>
+            <sys_created_on>2026-02-22 04:16:33</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>bd88e09c831b36105dafc2dfeeaad3b6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-22 04:00:45</sys_updated_on>
-            <value>mouse_keyboard</value>
+            <sys_updated_on>2026-02-22 04:16:33</sys_updated_on>
+            <value>approved</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>asset_type</element>
+            <element>status</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Software License</label>
+            <label>Rejected</label>
             <language>en</language>
-            <name>x_1160184_it_ass_0_asset_catalog</name>
+            <name>x_1160184_it_ass_0_asset_request</name>
             <sequence>3</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-22 04:00:45</sys_created_on>
+            <sys_created_on>2026-02-22 04:16:33</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>3588e09c831b36105dafc2dfeeaad3b8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-22 04:00:45</sys_updated_on>
-            <value>software_license</value>
+            <sys_updated_on>2026-02-22 04:16:33</sys_updated_on>
+            <value>rejected</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>asset_type</element>
+            <element>status</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Others</label>
+            <label>Fulfilled</label>
             <language>en</language>
-            <name>x_1160184_it_ass_0_asset_catalog</name>
+            <name>x_1160184_it_ass_0_asset_request</name>
             <sequence>4</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-22 04:00:45</sys_created_on>
+            <sys_created_on>2026-02-22 04:16:33</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>b988e09c831b36105dafc2dfeeaad3b9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-22 04:00:45</sys_updated_on>
-            <value>others</value>
+            <sys_updated_on>2026-02-22 04:16:33</sys_updated_on>
+            <value>fulfilled</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Received</label>
+            <language>en</language>
+            <name>x_1160184_it_ass_0_asset_request</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-22 04:16:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-22 04:16:33</sys_updated_on>
+            <value>received</value>
         </sys_choice>
     </sys_choice>
 </record_update>

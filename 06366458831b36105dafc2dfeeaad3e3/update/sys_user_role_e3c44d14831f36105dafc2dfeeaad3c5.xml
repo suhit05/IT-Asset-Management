@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>For managers who will aprrove asset request.</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>Lf23tVFkQFFelsZ5tfIMB/sgkrpbVvxwOZLIdCz65EY=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1160184_it_ass_0.asset_manager</name>

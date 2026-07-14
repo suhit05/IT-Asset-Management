@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8e2724d8831b36105dafc2dfeeaad398" label="Asset Catalog" max_length="40" name="x_1160184_it_ass_0_asset_catalog" type="collection">
+        <element label="Cost" max_length="38" name="cost" type="decimal"/>
+        <element label="Available Stock" max_length="40" name="available_stock" type="integer"/>
+        <element label="Description" max_length="200" name="description" type="string"/>
+        <element choice="1" label="Asset type" max_length="40" name="asset_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Software License" sequence="3" value="software_license"/>
+                <element inactive_on_update="false" label="Monitor" sequence="1" value="monitor"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="laptop"/>
+                <element inactive_on_update="false" label="Others" sequence="4" value="others"/>
+                <element inactive_on_update="false" label="Mouse/Keyboard" sequence="2" value="mouse_keyboard"/>
+            </choice>
+        </element>
+        <element label="Name" max_length="100" name="name" type="string"/>
+    </element>
+</database>

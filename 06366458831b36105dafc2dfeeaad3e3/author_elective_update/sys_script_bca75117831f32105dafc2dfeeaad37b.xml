@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1160184_it_ass_0_asset_request</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>BR3 — LOG STATUS CHANGE</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+
+gs.info("Dummy BR Triggered!");
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-03 15:17:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bca75117831f32105dafc2dfeeaad37b</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_name>BR3 — LOG STATUS CHANGE</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+        <sys_update_name>sys_script_bca75117831f32105dafc2dfeeaad37b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 17:40:30</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=bca75117831f32105dafc2dfeeaad37b"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</application>
+        <file_path/>
+        <instance_id>5a3d19d3fb896e54363cf633beefdc27</instance_id>
+        <instance_name>dev337823</instance_name>
+        <name>sys_script_bca75117831f32105dafc2dfeeaad37b</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;x_1160184_it_ass_0_asset_request&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;BR3 — LOG STATUS CHANGE&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+
+gs.info("Dummy BR Triggered!");
+
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-03-03 15:17:30&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;bca75117831f32105dafc2dfeeaad37b&lt;/sys_id&gt;&lt;sys_mod_count&gt;20&lt;/sys_mod_count&gt;&lt;sys_name&gt;BR3 — LOG STATUS CHANGE&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0"&gt;06366458831b36105dafc2dfeeaad3e3&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="IT Asset Request Manager"&gt;06366458831b36105dafc2dfeeaad3e3&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_bca75117831f32105dafc2dfeeaad37b&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-26 17:40:30&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;after&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=bca75117831f32105dafc2dfeeaad37b"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>472035720</payload_hash>
+        <record_name>BR3 — LOG STATUS CHANGE</record_name>
+        <reverted_from/>
+        <source>8e366458831b36105dafc2dfeeaad3e5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 17:40:30</sys_created_on>
+        <sys_id>e000e612834543905dafc2dfeeaad30e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e655fb1280000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 17:40:30</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>6c00e6121e4543909116a5ee9f48390c</update_guid>
+        <update_guid_history>6c00e6121e4543909116a5ee9f48390c:472035720,627ec6a8be67321020a89a0867aa5261:-2066855702,68cc0264a56732102e60ba3c506480f8:1676380739,7f4b0224bb6732105eb7229941717624:-53411875,d94b4ee0c8673210b2b593ad8c5b6558:1868863556,a23b0ee0ba67321012592bdc4f42066f:-1146327153,4a3982eceb273210d47b7682cd7c0295:-1192487288,b3d802ec0b273210109e898eb5a12a9a:721445135,10c3c264cb2732104d6a3cf9e597094b:-1950547563,f9830e2469273210a62ba521a59d0741:-391362657,b1f24ae0d52732105d07a382a1c2193e:1350703373,fa318eec83e332103b193c6848aea3f8:-1474160887,6aeb25a40d633210c02a2a1e5d047620:-2040169579,236be960a66332107c749d928af41109:84173265,703be92447633210c94fa1d959759bff:859123921,306f19d3ed5f32101c2f7941cac3b7ff:-1240368505,dcdb991fd31f32105a5637cb94c3366b:1338016382,258b1d9b781f3210c195ce6b0f0350d0:-1383629184,844ad55bfa1f3210c36ee2022c79cc5d:-1676148178,3af9991bf81f3210ee2734715cbaca53:-44833484,b6b9951b9a1f3210815bb4c95d031e20:-2029163884</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 17:42:26</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>1525ed45df48432682e38e74373853e4</sys_id>
+        <sys_metadata>bca75117831f32105dafc2dfeeaad37b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BR3 — LOG STATUS CHANGE</sys_name>
+        <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+        <sys_parent display_value=" Asset Request">48c9a810835b36105dafc2dfeeaad3df</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+        <sys_scope_delete display_value="">82dd0d9c78ff4086a72d13033503e731</sys_scope_delete>
+        <sys_update_name>sys_script_bca75117831f32105dafc2dfeeaad37b</sys_update_name>
+        <sys_update_version display_value="sys_script_bca75117831f32105dafc2dfeeaad37b">e000e612834543905dafc2dfeeaad30e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 17:42:26</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

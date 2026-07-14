@@ -24,7 +24,7 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1160184_it_ass_0_asset_request" name="x_1160184_it_ass_0_asset_request" sys_domain="global" view="Default view">293791d3831f32105dafc2dfeeaad328</sys_ui_form>
-            <sys_ui_section caption="New Section" display_value="New Section" name="x_1160184_it_ass_0_asset_request" sys_domain="global" view="Default view">693751d3831f32105dafc2dfeeaad3b4</sys_ui_section>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_1160184_it_ass_0_asset_request" sys_domain="global" view="Default view">693751d3831f32105dafc2dfeeaad3b4</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-03-03 15:06:30</sys_updated_on>
         </sys_ui_form_section>

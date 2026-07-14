@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cb00c91c83db36105dafc2dfeeaad35c" label="Asset" max_length="40" name="x_1160184_it_ass_0_asset" type="collection">
+        <element label="Purchase Date" max_length="40" name="purchase_date" type="glide_date"/>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Cost" max_length="40" name="cost" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Enter IP Adress" max_length="60" name="u_enter_ip_address" type="string"/>
+        <element label="Asset Name" max_length="100" name="asset_name" type="string"/>
+        <element label="Serial Number" max_length="100" name="serial_number" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Retired" sequence="3" value="retired"/>
+                <element inactive_on_update="false" label="Assigned" sequence="1" value="assigned"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+                <element inactive_on_update="false" label="Under Maintenance" sequence="2" value="under_maintenance"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="City" max_length="40" name="u_city" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Country" max_length="40" name="u_country" type="string"/>
+        <element choice="1" label="Asset Type" max_length="40" name="asset_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Monitor" sequence="1" value="monitor"/>
+                <element inactive_on_update="false" label="Others" sequence="4" value="others"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="laptop"/>
+                <element inactive_on_update="false" label="Mouse/Keyboard" sequence="2" value="mouse_keyboard"/>
+                <element inactive_on_update="false" label="Software License" sequence="3" value="software_license"/>
+            </choice>
+        </element>
+        <element label="Asset Request" max_length="32" name="asset_requet" reference="x_1160184_it_ass_0_asset_request" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="TimeZone" max_length="40" name="u_timezone" type="string"/>
+        <index name="index">
+            <element name="asset_requet"/>
+        </index>
+        <index name="index2">
+            <element name="assigned_to"/>
+        </index>
+    </element>
+</database>

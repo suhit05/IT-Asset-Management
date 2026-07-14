@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_1160184_it_ass_0_asset">x_1160184_it_ass_0_asset</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>ASTT</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-22 05:43:31</sys_created_on>
+        <sys_id>5f000d1c83db36105dafc2dfeeaad355</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ASTT</sys_name>
+        <sys_package display_value="IT Asset Request Manager" source="x_1160184_it_ass_0">06366458831b36105dafc2dfeeaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IT Asset Request Manager">06366458831b36105dafc2dfeeaad3e3</sys_scope>
+        <sys_update_name>sys_number_5f000d1c83db36105dafc2dfeeaad355</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-22 05:43:31</sys_updated_on>
+    </sys_number>
+</record_update>

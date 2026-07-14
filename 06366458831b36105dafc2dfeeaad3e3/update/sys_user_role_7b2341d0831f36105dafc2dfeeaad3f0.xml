@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>For normal employee who will request asset.</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>MHsVRPPWEmMgkJNGGwP5ViosH2afFtnUf9r/WZTM8ng=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1160184_it_ass_0.asset_user</name>

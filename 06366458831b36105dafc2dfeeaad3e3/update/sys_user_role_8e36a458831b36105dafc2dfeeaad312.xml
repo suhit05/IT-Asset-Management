@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>One with full access to the application.</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>VcDZUjf9UhtLOBQ00bLVYrwVzKaIPnma1/3Km/pMq/A=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1160184_it_ass_0.asset_admin</name>
